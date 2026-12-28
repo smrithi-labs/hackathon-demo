@@ -1,4 +1,4 @@
-# VounchAI Demo
+# VouchAI Demo
 A lightweight multi-agent pipeline with SHA-256 hash-chained ledger logging and dynamic reputation updates.
 
 ## How to Run
